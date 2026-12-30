@@ -13,8 +13,7 @@ const projects = [
       "Digital Finance Platform, Delivering Smarter Financial Solutions for Modern Businesses.",
     icon: ShieldCheck,
     tags: ["Functional Testing", "API Testing", "Regression Testing", "Integration Testing"],
-    contribution:
-      "Illustrative case study — replace with your actual project details.",
+    contribution: "Contributed to platform quality through functional, API, regression, and integration testing. Validated financial workflows, identified defects, and supported reliable releases."
   },
   {
     number: "02",
@@ -25,7 +24,7 @@ const projects = [
     icon: Code2,
     tags: ["Manual Testing", "E2E Testing", "Test Planning", "Defect Management"],
     contribution:
-      "Illustrative case study — replace with your actual project details.",
+  "Performed manual and end-to-end testing of application workflows, designed test scenarios, managed defects, and helped ensure reliable functionality across the platform."
   },
   {
     number: "03",
@@ -34,9 +33,9 @@ const projects = [
     description:
       "Cloud-Based HR Platform Specializing in Onboarding and Offboarding Processes.",
     icon: ShoppingCart,
-    tags: ["Cypress", "Selenium", "Automation", "API Testing"],
+    tags: ["Selenium", "Automation", "API Testing", "Database Testing"],
     contribution:
-      "Illustrative case study — replace with your actual project details.",
+  "Contributed to automation and API testing, validated onboarding and offboarding workflows, and supported application quality through systematic testing and defect identification."
   },
   {
     number: "04",
@@ -45,9 +44,8 @@ const projects = [
     description:
       "Resale Operating System for Online, In-store and Warehouse Systems.",
     icon: ShoppingCart,
-    tags: ["Cypress", "Selenium", "Automation", "API Testing"],
-    contribution:
-      "Illustrative case study — replace with your actual project details.",
+    tags: ["Playwright", "Automation", "API Testing", "Manual Testing", "Test Planning"],
+    contribution: "Supported application quality through automation, API, and manual testing. Designed test scenarios, validated business workflows, and helped identify functional issues."
   }
 ];
 
