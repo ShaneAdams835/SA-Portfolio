@@ -67,12 +67,18 @@ export default function About() {
                 product quality.
               </p>
 
+
               <a
                 href="#contact"
-                className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-violet-300 transition hover:text-violet-200"
+                className="group mt-8 inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-violet-500/10 px-5 py-3 text-sm font-semibold text-violet-300 shadow-[0_0_20px_rgba(139,92,246,0.08)] transition-all duration-300 hover:border-violet-400/60 hover:bg-violet-500/20 hover:text-white hover:shadow-[0_0_25px_rgba(139,92,246,0.2)]"
               >
-                Let's work together <ArrowUpRight size={17} />
+                <span>Let's work together</span>
+                <ArrowUpRight
+                  size={17}
+                  className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                />
               </a>
+
             </div>
 
             <div className="grid gap-4">
